@@ -1,0 +1,4 @@
+tushare==1.4.29
+pandas==2.3.0
+numpy==2.1.0
+matplotlib==3.9.0
