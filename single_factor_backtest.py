@@ -12,8 +12,8 @@ import datetime
 
 # 预设区 
 TOKEN = "tushare token"
-START_DATE = "20250101"
-END_DATE = "20250630"
+START_DATE = "20260101"
+END_DATE = "20260630"
 MOMENTUM_WINDOW = 20
 FOLDER = "./data"
 CAL_FILE = "trade_cal.csv"
